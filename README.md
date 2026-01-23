@@ -3,7 +3,7 @@
 <ul>
   <li>📚 I’m currently focusing on <b>C++, Java, Python</b>
   <li>📩 How to reach me: <a href="mailto:baldinifilippo4.commercial@gmail.com" target="_blank style="text-decoration: none; color: inherit;">Email</a></li>
-  <li>📄 Check out my <a href="https://profile.indeed.com/p/filippob-r2plh29" target="_blank">CV</a></li>
+  <li>📄 Check out my <a href="./cv.pdf" target="_blank">CV</a></li>
 </ul>
 
 <h3 align="left">Connect with me:</h3>
