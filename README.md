@@ -30,9 +30,3 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vsCode" width="40" height="40"/>
 </p>
-
-<p align="left">
-  <a href="https://github.com/filippob04">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=filippob04&show_icons=true&theme=github_dark&locale=en&layout=compact" alt="stats" />
-  </a>
-</p>
