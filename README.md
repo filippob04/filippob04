@@ -1,7 +1,7 @@
 <h1 align="left">Hi 👋, I'm Filippo Baldini</h1>
-<h3 align="left">Computer Science student at University of Genoa</h3>
+<h3 align="left">Computer Engineering - Artificial Intelligence student at University of Parma</h3>
 <ul>
-  <li>📚 I’m currently focusing on <b>C++, Java, Python</b>
+  <li>📚 I’m currently focusing on <b>Raft consensus Algorithm</b>
   <li>📩 How to reach me: <a href="mailto:baldinifilippo4.commercial@gmail.com" target="_blank style="text-decoration: none; color: inherit;">Email</a></li>
   <li>📄 Check out my <a href="./cv.pdf" target="_blank">CV</a></li>
 </ul>
